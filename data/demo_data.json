@@ -1,0 +1,33 @@
+{
+  "sample_application": {
+    "applicationId": "MB-20260129-0001",
+    "submittedAt": "2026-01-29T10:00:00.000Z",
+    "basicDetails": {
+      "firstName": "Sample",
+      "middleName": "",
+      "lastName": "User",
+      "dateOfBirth": "2000-05-15",
+      "age": 25,
+      "gender": "male",
+      "phone": "9876543210",
+      "email": "sample@example.com",
+      "addressLine1": "123 Main Street",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400001",
+      "skills": "Communication, Excel"
+    },
+    "educationDetails": {
+      "highestQualification": "twelfth",
+      "boardOrUniversity": "CBSE",
+      "yearOfPassing": "2018",
+      "percentage": "75",
+      "mockedSubjects": [
+        { "name": "Physics", "score": "72/100" },
+        { "name": "Chemistry", "score": "75/100" },
+        { "name": "Maths", "score": "79/100" }
+      ]
+    },
+    "documents": []
+  }
+}

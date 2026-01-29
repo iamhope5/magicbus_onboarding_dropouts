@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { font-family: Inter, system-ui, Arial; margin: 0; background: #f5f7fb; color:#111; }
+.container { max-width: 720px; margin: 24px auto; padding: 16px; }
+h1 { text-align: center; margin-bottom: 12px }
+.card { background: white; padding: 16px; border-radius: 8px; box-shadow: 0 6px 18px rgba(12,24,40,0.06); display:flex; flex-direction:column; gap:10px }
+label { display:flex; flex-direction:column; font-size:14px }
+input[type="text"], input[type="file"], input[type="date"], input { padding: 10px; margin-top:6px; border-radius:6px; border:1px solid #e3e6ee }
+.primary { margin-top:8px; padding: 10px; background:#0b69ff; color: white; border: none; border-radius: 6px; font-weight:600 }
+.overlay { position: fixed; left:0; right:0; top:0; bottom:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.35) }
+.loader { padding: 18px 24px; background:white; border-radius:8px; font-weight:600 }
+.result { margin-top:16px; background:white; padding:12px; border-radius:8px }
+.message.error { margin-top:12px; color: #a72; }
+.foot { margin-top: 18px; text-align:center; color: #666 }
+@media (max-width:600px) { .container { padding: 10px; margin: 8px } .card { padding:12px } }

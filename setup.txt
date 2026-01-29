@@ -1,0 +1,68 @@
+Problem Statement:
+Magic Bus aims to revolutionise youth mobilisation for its skilling and job placement programmes. Today, onboarding young people aged 18-25 can take up to 60 days and requires significant manual effort due to fragmented processes. This makes it challenging to identify eligible candidates, maintain consistent screening and engagement, and prevent dropouts during mobilisation. Limited visibility into which channels and strategies work means resources may be misallocated without clear evidence of impact.
+The goal is to empower this charity through the development of an Al-powered solution that: 
+- Predicts and identifies the right people to target using data-driven identification and insight
+- Automates key steps in sign-up and onboarding to reduce time and effort
+- Optimises engagement channels for maximum reach and impact
+- Improves retention and job placement outcomes through intelligent recommendations
+
+Solution:
+
+I want to create a demo web appication using react as frontend and python for backend optimised for mobile and desktop view. The web application contains 4 screens- Onboarding form, Document Upload, Preview and Confirmation, KYC verification.
+
+I have the code for all the screens and I want to integrate them into one workflow: 
+Onboarding form -> Document Upload -> Preview and Confirmation -> KYC verification
+
+I'm giving you a sample folder structure for this project, please make changes in it if required:
+
+MagicBus/
+├─ frontend/
+│  ├─ public/
+│  │  └─ index.html
+│  ├─ src/
+│  │  ├─ components/
+│  │  │  ├─ OnboardingForm/
+│  │  │  │  └─ OnboardingForm.jsx
+│  │  │  ├─ DocumentUpload/
+│  │  │  │  └─ DocumentUpload.jsx
+│  │  │  ├─ PreviewConfirm/
+│  │  │  │  └─ PreviewConfirm.jsx
+│  │  │  ├─ KYCVerification/
+│  │  │  │  └─ KYCVerification.jsx
+│  │  ├─ context/
+│  │  │  └─ OnboardContext.jsx
+│  │  ├─ pages/
+│  │  │  └─ WorkflowPage.jsx
+│  │  ├─ App.jsx
+│  │  ├─ index.jsx
+│  │  └─ api.js
+│  ├─ package.json
+│  └─ tailwind.config.js or styles.css
+├─ backend/
+│  ├─ app.py
+│  ├─ routes/
+│  │  └─ onboarding_routes.py
+│  ├─ services/
+│  │  ├─ kyc_service.py
+│  ├─ data_store.py
+│  ├─ requirements.txt
+│  └─ utils.py
+├─ data/
+│  └─ demo_data.json
+├─ README.md
+
+
+Currently, the folders contained in the root directory are Onboarding_process and KYC_verification. 
+1. Onboarding_process: contains Onboarding form, Document Upload, Preview and Confirmation screens with a submit button that should leads to kyc verification. 
+2. KYC_verification: contains the backend for KYC verification and frontend for KYC verification screen.
+
+Payload:
+- Input payload to KYC_verification will be the output json response on submit button from Preview and Confirmation of Onboarding_process.
+- The Response of KYC_verification will contain the complete input payload with an additional KYC_verification flag.
+
+Make sure you update the readme file as a final action item from above request
+
+
+
+
+------------
